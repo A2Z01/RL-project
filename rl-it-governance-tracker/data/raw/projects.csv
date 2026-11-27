@@ -1,0 +1,31 @@
+project_id,project_name,brand,channel,region,owner,start_date,deadline,budget_inr,actual_spend_inr
+PRJ-001,POS Upgrade - Flagship Stores,Ralph Lauren Home,Stores,APAC,A. Sharma,2026-06-27,2026-11-14,10700000,11406000
+PRJ-002,Endless Aisle Kiosk Rollout,Lauren Ralph Lauren,E-commerce,North America,P. Nair,2026-07-03,2027-05-03,16150000,17427000
+PRJ-003,E-commerce Platform Re-platform,Polo Ralph Lauren,E-commerce,North America,J. Miller,2026-04-01,2026-11-22,13150000,14985000
+PRJ-004,RFID Inventory Tracking,RRL,Wholesale,Europe,S. Dubois,"Apr 11, 2026",2026-11-10,22600000,21218000
+PRJ-005,Wholesale EDI Modernization,Polo Ralph Lauren,E-commerce,APAC,P. Nair,2026-01-25,2027-01-28,14800000,14238000
+PRJ-006,Store Wi-Fi Refresh,Lauren Ralph Lauren,Wholesale,Europe,K. Tanaka,2026-07-03,2026-11-06,37500000,39806000
+PRJ-007,Clienteling App for Stylists,Polo Ralph Lauren,Stores,North America,A. Sharma,2026-06-29,2027-03-16,28650000,25420000
+PRJ-008,Order Management System Upgrade,Ralph Lauren Home,E-commerce,Europe,R. Iyer,2026-03-26,2027-01-17,25500000,32873000
+PRJ-009,Data Lake Migration,RRL,Stores,N. America,L. Rossi,2026-04-24,2027-04-23,18550000,20123000
+PRJ-010,SAP S/4HANA Finance Rollout,Polo Ralph Lauren,E-commerce,APAC,M. Chen,2026-07-26,2027-05-05,30250000,31971000
+PRJ-011,Mobile POS for Pop-up Stores,RRL,Wholesale,APAC,S. Dubois,2026-07-08,"Nov 28, 2026",28950000,26683000
+PRJ-012,Buy Online Pick-up In Store,Lauren Ralph Lauren,Wholesale,North America,J. Miller,2026-03-13,2027-06-14,20000000,25825000
+PRJ-013,Warehouse Scanner Refresh,Polo Ralph Lauren,Wholesale,APAC,S. Dubois,2026-02-15,2027-06-29,20250000,20120000
+PRJ-014,Endpoint Detection & Response,Lauren Ralph Lauren,Wholesale,Europe,J. Miller,2026-03-07,2026-10-30,5950000,7718000
+PRJ-015,Service Desk Consolidation,Lauren Ralph Lauren,E-commerce,North America,M. Chen,2026-06-22,2027-06-01,29850000,29482000
+PRJ-016,Digital Receipts,Ralph Lauren Home,Wholesale,North America,R. Iyer,2026-06-25,2027-04-10,32600000,31743000
+PRJ-017,Loyalty Platform Integration,Polo Ralph Lauren,Wholesale,North America,A. Sharma,2026-03-02,2026-10-04,17650000,15032000
+PRJ-018,Store Network SD-WAN,Lauren Ralph Lauren,Wholesale,North America,L. Rossi,2026-06-25,2027-06-06,8450000,8520000
+PRJ-019,Product Information Management,Ralph Lauren Home,E-commerce,APAC,M. Chen,2026-01-29,2026-11-19,34200000,31892000
+PRJ-020,B2B Wholesale Portal,RRL,Stores,Europe,K. Tanaka,20/01/2026,2027-04-25,28900000,30552000
+PRJ-021,Personalization Engine,Polo Ralph Lauren,Stores,North America,A. Sharma,2026-01-24,2027-05-15,14700000,13573000
+PRJ-022,Payment Gateway Upgrade,Ralph Lauren Home,Stores,North America,M. Chen,2026-01-20,2026-12-24,17100000,14334000
+PRJ-023,Store Analytics Dashboard,Lauren Ralph Lauren,Stores,Europe,P. Nair,2026-06-23,2027-06-07,28250000,30591000
+PRJ-024,Corporate Laptop Refresh,Lauren Ralph Lauren,Stores,North America,J. Miller,2026-06-03,2027-06-02,7950000,7419000
+PRJ-025,Returns Automation,Polo Ralph Lauren,Wholesale,North America,J. Miller,2026-05-30,2027-02-04,8500000,7963000
+PRJ-026,Supply Chain Visibility,Lauren Ralph Lauren,E-commerce,EU,M. Chen,2026-07-07,2027-03-10,38650000,36109000
+PRJ-027,Contact Center Cloud Migration,Polo Ralph Lauren,Stores,North America,K. Tanaka,2026-01-07,2027-05-23,39350000,50624000
+PRJ-028,Single Sign-On Rollout,Ralph Lauren Home,Wholesale,APAC,P. Nair,2026-03-18,2026-12-20,18550000,15405000
+PRJ-029,Visual Merchandising App,RRL,Stores,APAC,J. Miller,2026-01-31,2026-12-08,38450000,46731000
+PRJ-030,Disaster Recovery Upgrade,Ralph Lauren Home,E-commerce,APAC,A. Sharma,2026-06-29,2027-02-13,33300000,27831000

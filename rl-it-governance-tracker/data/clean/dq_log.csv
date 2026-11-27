@@ -1,0 +1,101 @@
+log_id,table,record_id,column,issue_type,original_value,cleaned_value
+DQ-001,projects,PRJ-009,region,Region typo,N. America,North America
+DQ-002,projects,PRJ-026,region,Region typo,EU,Europe
+DQ-003,purchase_orders,PO-1005,region,Region typo,north america,North America
+DQ-004,purchase_orders,PO-1010,region,Region typo,apac,APAC
+DQ-005,purchase_orders,PO-1014,region,Region typo,europe,Europe
+DQ-006,purchase_orders,PO-1023,region,Region typo,APAC ,APAC
+DQ-007,purchase_orders,PO-1026,region,Region typo,Asia-Pacific,APAC
+DQ-008,purchase_orders,PO-1027,region,Region typo,apac,APAC
+DQ-009,purchase_orders,PO-1031,region,Region typo,NA,North America
+DQ-010,purchase_orders,PO-1033,region,Region typo,north america,North America
+DQ-011,purchase_orders,PO-1035,region,Region typo,N. America,North America
+DQ-012,purchase_orders,PO-1048,region,Region typo,NA,North America
+DQ-013,purchase_orders,PO-1063,region,Region typo,north america,North America
+DQ-014,purchase_orders,PO-1085,region,Region typo,Europe ,Europe
+DQ-015,purchase_orders,PO-1097,region,Region typo,north america,North America
+DQ-016,purchase_orders,PO-1100,region,Region typo,north america,North America
+DQ-017,purchase_orders,PO-1106,region,Region typo,europe,Europe
+DQ-018,purchase_orders,PO-1122,region,Region typo,APAC ,APAC
+DQ-019,purchase_orders,PO-1132,region,Region typo,europe,Europe
+DQ-020,purchase_orders,PO-1134,region,Region typo,north america,North America
+DQ-021,purchase_orders,PO-1144,region,Region typo,Asia-Pacific,APAC
+DQ-022,saas_licences,SAAS-004,region,Region typo,north america,North America
+DQ-023,saas_licences,SAAS-009,region,Region typo,N. America,North America
+DQ-024,saas_licences,SAAS-011,region,Region typo,apac,APAC
+DQ-025,projects,PRJ-004,start_date,Mixed date format,"Apr 11, 2026",2026-04-11
+DQ-026,projects,PRJ-020,start_date,Mixed date format,20/01/2026,2026-01-20
+DQ-027,projects,PRJ-011,deadline,Mixed date format,"Nov 28, 2026",2026-11-28
+DQ-028,purchase_orders,PO-1004,po_date,Mixed date format,28-Sep-2026,2026-09-28
+DQ-029,purchase_orders,PO-1006,po_date,Mixed date format,"May 09, 2026",2026-05-09
+DQ-030,purchase_orders,PO-1009,po_date,Mixed date format,03-Jul-2026,2026-07-03
+DQ-031,purchase_orders,PO-1014,po_date,Mixed date format,16/05/2026,2026-05-16
+DQ-032,purchase_orders,PO-1016,po_date,Mixed date format,19-Sep-2026,2026-09-19
+DQ-033,purchase_orders,PO-1020,po_date,Mixed date format,27/07/2026,2026-07-27
+DQ-034,purchase_orders,PO-1028,po_date,Mixed date format,28-Jun-2026,2026-06-28
+DQ-035,purchase_orders,PO-1030,po_date,Mixed date format,08-Jul-2026,2026-07-08
+DQ-036,purchase_orders,PO-1033,po_date,Mixed date format,07-Oct-2026,2026-10-07
+DQ-037,purchase_orders,PO-1038,po_date,Mixed date format,"Jun 23, 2026",2026-06-23
+DQ-038,purchase_orders,PO-1042,po_date,Mixed date format,"Jul 13, 2026",2026-07-13
+DQ-039,purchase_orders,PO-1044,po_date,Mixed date format,27/08/2026,2026-08-27
+DQ-040,purchase_orders,PO-1057,po_date,Mixed date format,"Apr 02, 2026",2026-04-02
+DQ-041,purchase_orders,PO-1059,po_date,Mixed date format,11-Aug-2026,2026-08-11
+DQ-042,purchase_orders,PO-1065,po_date,Mixed date format,"Oct 08, 2026",2026-10-08
+DQ-043,purchase_orders,PO-1068,po_date,Mixed date format,"Jun 01, 2026",2026-06-01
+DQ-044,purchase_orders,PO-1072,po_date,Mixed date format,08/07/2026,2026-07-08
+DQ-045,purchase_orders,PO-1077,po_date,Mixed date format,"Oct 13, 2026",2026-10-13
+DQ-046,purchase_orders,PO-1079,po_date,Mixed date format,09-Jul-2026,2026-07-09
+DQ-047,purchase_orders,PO-1083,po_date,Mixed date format,26/06/2026,2026-06-26
+DQ-048,purchase_orders,PO-1110,po_date,Mixed date format,17/09/2026,2026-09-17
+DQ-049,purchase_orders,PO-1118,po_date,Mixed date format,05/10/2026,2026-10-05
+DQ-050,purchase_orders,PO-1141,po_date,Mixed date format,31-Aug-2026,2026-08-31
+DQ-051,purchase_orders,PO-1146,po_date,Mixed date format,03/05/2026,2026-05-03
+DQ-052,invoices,INV-50010,invoice_date,Mixed date format,21/05/2026,2026-05-21
+DQ-053,invoices,INV-50014,invoice_date,Mixed date format,"May 29, 2026",2026-05-29
+DQ-054,invoices,INV-50015,invoice_date,Mixed date format,"May 30, 2026",2026-05-30
+DQ-055,invoices,INV-50026,invoice_date,Mixed date format,15-Jun-2026,2026-06-15
+DQ-056,invoices,INV-50033,invoice_date,Mixed date format,22-Jun-2026,2026-06-22
+DQ-057,invoices,INV-50039,invoice_date,Mixed date format,27-Jun-2026,2026-06-27
+DQ-058,invoices,INV-50044,invoice_date,Mixed date format,"Jun 29, 2026",2026-06-29
+DQ-059,invoices,INV-50092,invoice_date,Mixed date format,09/08/2026,2026-08-09
+DQ-060,invoices,INV-50103,invoice_date,Mixed date format,"Aug 19, 2026",2026-08-19
+DQ-061,invoices,INV-50106,invoice_date,Mixed date format,"Aug 21, 2026",2026-08-21
+DQ-062,invoices,INV-50109,invoice_date,Mixed date format,25-Aug-2026,2026-08-25
+DQ-063,invoices,INV-50111,invoice_date,Mixed date format,26/08/2026,2026-08-26
+DQ-064,invoices,INV-50112,invoice_date,Mixed date format,"Aug 29, 2026",2026-08-29
+DQ-065,invoices,INV-50122,invoice_date,Mixed date format,06/09/2026,2026-09-06
+DQ-066,invoices,INV-50126,invoice_date,Mixed date format,11/09/2026,2026-09-11
+DQ-067,invoices,INV-50130,invoice_date,Mixed date format,14-Sep-2026,2026-09-14
+DQ-068,invoices,INV-50136,invoice_date,Mixed date format,18-Sep-2026,2026-09-18
+DQ-069,invoices,INV-50138,invoice_date,Mixed date format,20-Sep-2026,2026-09-20
+DQ-070,invoices,INV-50146,invoice_date,Mixed date format,13/10/2026,2026-10-13
+DQ-071,invoices,INV-50150,invoice_date,Mixed date format,18-Oct-2026,2026-10-18
+DQ-072,invoices,INV-50159,invoice_date,Mixed date format,"Oct 26, 2026",2026-10-26
+DQ-073,invoices,INV-50160,invoice_date,Mixed date format,27/10/2026,2026-10-27
+DQ-074,invoices,INV-50163,invoice_date,Mixed date format,03-Nov-2026,2026-11-03
+DQ-075,invoices,INV-50169,invoice_date,Mixed date format,"Nov 10, 2026",2026-11-10
+DQ-076,saas_licences,SAAS-001,renewal_date,Mixed date format,"Jun 07, 2027",2027-06-07
+DQ-077,saas_licences,SAAS-002,renewal_date,Mixed date format,29/10/2026,2026-10-29
+DQ-078,saas_licences,SAAS-005,renewal_date,Mixed date format,31-Mar-2027,2027-03-31
+DQ-079,saas_licences,SAAS-007,renewal_date,Mixed date format,02-May-2027,2027-05-02
+DQ-080,saas_licences,SAAS-018,renewal_date,Mixed date format,"Nov 09, 2026",2026-11-09
+DQ-081,saas_licences,SAAS-019,renewal_date,Mixed date format,15/04/2027,2027-04-15
+DQ-082,invoices,INV-50016,vendor,Vendor name casing/spaces,Salesforce ,Salesforce
+DQ-083,invoices,INV-50020,vendor,Vendor name casing/spaces,HP Inc ,HP Inc
+DQ-084,invoices,INV-50021,vendor,Vendor name casing/spaces,salesforce,Salesforce
+DQ-085,invoices,INV-50029,vendor,Vendor name casing/spaces,salesforce,Salesforce
+DQ-086,invoices,INV-50091,vendor,Vendor name casing/spaces,SERVICENOW,ServiceNow
+DQ-087,invoices,INV-50113,vendor,Vendor name casing/spaces,Accenture ,Accenture
+DQ-088,invoices,INV-50127,vendor,Vendor name casing/spaces,Microsoft ,Microsoft
+DQ-089,invoices,INV-50132,vendor,Vendor name casing/spaces,Microsoft ,Microsoft
+DQ-090,invoices,INV-50133,vendor,Vendor name casing/spaces,deloitte,Deloitte
+DQ-091,invoices,INV-50138,vendor,Vendor name casing/spaces,oracle,Oracle
+DQ-092,invoices,INV-50177,vendor,Vendor name casing/spaces,accenture,Accenture
+DQ-093,purchase_orders,PO-1003,vendor,Blank vendor,(blank),Deloitte
+DQ-094,purchase_orders,PO-1043,vendor,Blank vendor,(blank),Infosys
+DQ-095,purchase_orders,PO-1057,vendor,Blank vendor,(blank),SAP
+DQ-096,purchase_orders,PO-1060,vendor,Blank vendor,(blank),Cisco
+DQ-097,purchase_orders,PO-1063,vendor,Blank vendor,(blank),Zebra Technologies
+DQ-098,purchase_orders,PO-1071,vendor,Blank vendor,(blank),Cisco
+DQ-099,purchase_orders,PO-1079,vendor,Blank vendor,(blank),Salesforce
+DQ-100,purchase_orders,PO-1139,vendor,Blank vendor,(blank),Accenture

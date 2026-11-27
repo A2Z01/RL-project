@@ -1,0 +1,151 @@
+po_id,project_id,vendor,brand,channel,region,category,po_date,po_amount_inr
+PO-1001,PRJ-003,Microsoft,Polo Ralph Lauren,E-commerce,North America,Software,2026-07-18,1615000
+PO-1002,PRJ-002,Infosys,Lauren Ralph Lauren,E-commerce,North America,Implementation Services,2026-06-25,865000
+PO-1003,PRJ-021,Deloitte,Polo Ralph Lauren,Stores,North America,Consulting,2026-05-12,3995000
+PO-1004,PRJ-015,Cisco,Lauren Ralph Lauren,E-commerce,North America,Network,2026-09-28,2385000
+PO-1005,PRJ-018,Infosys,Lauren Ralph Lauren,Wholesale,North America,Implementation Services,2026-04-29,585000
+PO-1006,PRJ-029,SAP,RRL,Stores,APAC,Software,2026-05-09,2990000
+PO-1007,PRJ-002,ServiceNow,Lauren Ralph Lauren,E-commerce,North America,Software,2026-07-04,3180000
+PO-1008,PRJ-018,Wipro,Lauren Ralph Lauren,Wholesale,North America,Managed Services,2026-07-20,850000
+PO-1009,PRJ-002,Deloitte,Lauren Ralph Lauren,E-commerce,North America,Consulting,2026-07-03,400000
+PO-1010,PRJ-029,Dell Technologies,RRL,Stores,APAC,Hardware,2026-05-24,3690000
+PO-1011,PRJ-008,Microsoft,Ralph Lauren Home,E-commerce,Europe,Software,2026-04-27,2010000
+PO-1012,PRJ-025,Cisco,Polo Ralph Lauren,Wholesale,North America,Network,2026-07-14,3375000
+PO-1013,PRJ-024,Wipro,Lauren Ralph Lauren,Stores,North America,Managed Services,2026-05-31,1030000
+PO-1014,PRJ-026,Salesforce,Lauren Ralph Lauren,E-commerce,Europe,Software,2026-05-16,2310000
+PO-1015,PRJ-001,Wipro,Ralph Lauren Home,Stores,APAC,Managed Services,2026-10-06,1900000
+PO-1016,PRJ-026,HP Inc,Lauren Ralph Lauren,E-commerce,Europe,Hardware,2026-09-19,3960000
+PO-1017,PRJ-026,Accenture,Lauren Ralph Lauren,E-commerce,Europe,Consulting,2026-06-08,1015000
+PO-1018,PRJ-026,SAP,Lauren Ralph Lauren,E-commerce,Europe,Software,2026-04-28,2155000
+PO-1019,PRJ-028,Infosys,Ralph Lauren Home,Wholesale,APAC,Implementation Services,2026-07-30,1335000
+PO-1020,PRJ-007,ServiceNow,Polo Ralph Lauren,Stores,North America,Software,2026-07-27,1990000
+PO-1021,PRJ-010,ServiceNow,Polo Ralph Lauren,E-commerce,APAC,Software,2026-05-29,1340000
+PO-1022,PRJ-001,Microsoft,Ralph Lauren Home,Stores,APAC,Software,2026-05-20,2240000
+PO-1023,PRJ-011,Deloitte,RRL,Wholesale,APAC,Consulting,2026-04-18,1625000
+PO-1024,PRJ-012,Microsoft,Lauren Ralph Lauren,Wholesale,North America,Software,2026-08-09,2245000
+PO-1025,PRJ-022,ServiceNow,Ralph Lauren Home,Stores,North America,Software,2026-08-16,1895000
+PO-1026,PRJ-001,TCS,Ralph Lauren Home,Stores,APAC,Implementation Services,2026-06-06,1110000
+PO-1027,PRJ-019,Deloitte,Ralph Lauren Home,E-commerce,APAC,Consulting,2026-04-10,755000
+PO-1028,PRJ-020,HP Inc,RRL,Stores,Europe,Hardware,2026-06-28,3930000
+PO-1029,PRJ-026,Dell Technologies,Lauren Ralph Lauren,E-commerce,Europe,Hardware,2026-07-21,3300000
+PO-1030,PRJ-017,TCS,Polo Ralph Lauren,Wholesale,North America,Implementation Services,2026-07-08,3150000
+PO-1031,PRJ-007,Deloitte,Polo Ralph Lauren,Stores,North America,Consulting,2026-04-12,3825000
+PO-1032,PRJ-014,Infosys,Lauren Ralph Lauren,Wholesale,Europe,Implementation Services,2026-08-12,2955000
+PO-1033,PRJ-022,SAP,Ralph Lauren Home,Stores,North America,Software,2026-10-07,3970000
+PO-1034,PRJ-022,Accenture,Ralph Lauren Home,Stores,North America,Consulting,2026-07-03,2405000
+PO-1035,PRJ-003,Microsoft,Polo Ralph Lauren,E-commerce,North America,Software,2026-06-24,3390000
+PO-1036,PRJ-011,Microsoft,RRL,Wholesale,APAC,Software,2026-05-02,3885000
+PO-1037,PRJ-029,Deloitte,RRL,Stores,APAC,Consulting,2026-08-08,1780000
+PO-1038,PRJ-022,HP Inc,Ralph Lauren Home,Stores,North America,Hardware,2026-06-23,2260000
+PO-1039,PRJ-023,Deloitte,Lauren Ralph Lauren,Stores,Europe,Consulting,2026-08-20,850000
+PO-1040,PRJ-007,HP Inc,Polo Ralph Lauren,Stores,North America,Hardware,2026-09-18,2140000
+PO-1041,PRJ-022,SAP,Ralph Lauren Home,Stores,North America,Software,2026-05-15,3350000
+PO-1042,PRJ-019,Deloitte,Ralph Lauren Home,E-commerce,APAC,Consulting,2026-07-13,3005000
+PO-1043,PRJ-027,Infosys,Polo Ralph Lauren,Stores,North America,Implementation Services,2026-06-17,1665000
+PO-1044,PRJ-007,HP Inc,Polo Ralph Lauren,Stores,North America,Hardware,2026-08-27,3305000
+PO-1045,PRJ-021,Dell Technologies,Polo Ralph Lauren,Stores,North America,Hardware,2026-07-29,2460000
+PO-1046,PRJ-015,Microsoft,Lauren Ralph Lauren,E-commerce,North America,Software,2026-05-25,2815000
+PO-1047,PRJ-016,Salesforce,Ralph Lauren Home,Wholesale,North America,Software,2026-10-06,1065000
+PO-1048,PRJ-022,TCS,Ralph Lauren Home,Stores,North America,Implementation Services,2026-06-12,2835000
+PO-1049,PRJ-022,Microsoft,Ralph Lauren Home,Stores,North America,Software,2026-09-06,1915000
+PO-1050,PRJ-003,ServiceNow,Polo Ralph Lauren,E-commerce,North America,Software,2026-10-10,1400000
+PO-1051,PRJ-022,Deloitte,Ralph Lauren Home,Stores,North America,Consulting,2026-05-28,1215000
+PO-1052,PRJ-005,Infosys,Polo Ralph Lauren,E-commerce,APAC,Implementation Services,2026-04-12,1450000
+PO-1053,PRJ-016,Oracle,Ralph Lauren Home,Wholesale,North America,Software,2026-10-14,570000
+PO-1054,PRJ-015,HP Inc,Lauren Ralph Lauren,E-commerce,North America,Hardware,2026-09-09,3145000
+PO-1055,PRJ-007,SAP,Polo Ralph Lauren,Stores,North America,Software,2026-09-26,2165000
+PO-1056,PRJ-016,HP Inc,Ralph Lauren Home,Wholesale,North America,Hardware,2026-06-02,955000
+PO-1057,PRJ-021,SAP,Polo Ralph Lauren,Stores,North America,Software,2026-04-02,745000
+PO-1058,PRJ-025,HP Inc,Polo Ralph Lauren,Wholesale,North America,Hardware,2026-05-27,1100000
+PO-1059,PRJ-026,SAP,Lauren Ralph Lauren,E-commerce,Europe,Software,2026-08-11,2575000
+PO-1060,PRJ-002,Cisco,Lauren Ralph Lauren,E-commerce,North America,Network,2026-06-03,820000
+PO-1061,PRJ-015,Wipro,Lauren Ralph Lauren,E-commerce,North America,Managed Services,2026-07-28,3615000
+PO-1062,PRJ-017,Cisco,Polo Ralph Lauren,Wholesale,North America,Network,2026-08-31,1820000
+PO-1063,PRJ-025,Zebra Technologies,Polo Ralph Lauren,Wholesale,North America,Store Hardware,2026-09-04,3880000
+PO-1064,PRJ-029,Cisco,RRL,Stores,APAC,Network,2026-07-19,3005000
+PO-1065,PRJ-015,Wipro,Lauren Ralph Lauren,E-commerce,North America,Managed Services,2026-10-08,2630000
+PO-1066,PRJ-015,Deloitte,Lauren Ralph Lauren,E-commerce,North America,Consulting,2026-10-10,1465000
+PO-1067,PRJ-027,Microsoft,Polo Ralph Lauren,Stores,North America,Software,2026-06-10,2865000
+PO-1068,PRJ-016,Microsoft,Ralph Lauren Home,Wholesale,North America,Software,2026-06-01,1605000
+PO-1069,PRJ-015,TCS,Lauren Ralph Lauren,E-commerce,North America,Implementation Services,2026-09-30,1660000
+PO-1070,PRJ-008,Deloitte,Ralph Lauren Home,E-commerce,Europe,Consulting,2026-06-25,1835000
+PO-1071,PRJ-029,Cisco,RRL,Stores,APAC,Network,2026-04-21,905000
+PO-1072,PRJ-005,Accenture,Polo Ralph Lauren,E-commerce,APAC,Consulting,2026-07-08,3750000
+PO-1073,PRJ-005,SAP,Polo Ralph Lauren,E-commerce,APAC,Software,2026-05-25,525000
+PO-1074,PRJ-014,HP Inc,Lauren Ralph Lauren,Wholesale,Europe,Hardware,2026-06-24,2975000
+PO-1075,PRJ-015,HP Inc,Lauren Ralph Lauren,E-commerce,North America,Hardware,2026-04-16,1255000
+PO-1076,PRJ-027,HP Inc,Polo Ralph Lauren,Stores,North America,Hardware,2026-07-09,3190000
+PO-1077,PRJ-023,Infosys,Lauren Ralph Lauren,Stores,Europe,Implementation Services,2026-10-13,3145000
+PO-1078,PRJ-013,Zebra Technologies,Polo Ralph Lauren,Wholesale,APAC,Store Hardware,2026-04-02,2000000
+PO-1079,PRJ-010,Salesforce,Polo Ralph Lauren,E-commerce,APAC,Software,2026-07-09,2345000
+PO-1080,PRJ-018,SAP,Lauren Ralph Lauren,Wholesale,North America,Software,2026-10-06,2995000
+PO-1081,PRJ-026,Oracle,Lauren Ralph Lauren,E-commerce,Europe,Software,2026-05-27,2695000
+PO-1082,PRJ-008,Deloitte,Ralph Lauren Home,E-commerce,Europe,Consulting,2026-07-21,2685000
+PO-1083,PRJ-001,HP Inc,Ralph Lauren Home,Stores,APAC,Hardware,2026-06-26,3620000
+PO-1084,PRJ-022,Salesforce,Ralph Lauren Home,Stores,North America,Software,2026-07-13,3905000
+PO-1085,PRJ-006,ServiceNow,Lauren Ralph Lauren,Wholesale,Europe,Software,2026-07-29,850000
+PO-1086,PRJ-020,Cisco,RRL,Stores,Europe,Network,2026-04-07,2215000
+PO-1087,PRJ-019,Oracle,Ralph Lauren Home,E-commerce,APAC,Software,2026-09-17,335000
+PO-1088,PRJ-003,Microsoft,Polo Ralph Lauren,E-commerce,North America,Software,2026-07-19,890000
+PO-1089,PRJ-028,Zebra Technologies,Ralph Lauren Home,Wholesale,APAC,Store Hardware,2026-05-17,455000
+PO-1090,PRJ-009,HP Inc,RRL,Stores,North America,Hardware,2026-06-23,1280000
+PO-1091,PRJ-015,Dell Technologies,Lauren Ralph Lauren,E-commerce,North America,Hardware,2026-06-26,2140000
+PO-1092,PRJ-009,Salesforce,RRL,Stores,North America,Software,2026-07-17,1490000
+PO-1093,PRJ-027,TCS,Polo Ralph Lauren,Stores,North America,Implementation Services,2026-07-30,295000
+PO-1094,PRJ-024,Cisco,Lauren Ralph Lauren,Stores,North America,Network,2026-04-14,1990000
+PO-1095,PRJ-008,Microsoft,Ralph Lauren Home,E-commerce,Europe,Software,2026-04-18,3535000
+PO-1096,PRJ-002,Salesforce,Lauren Ralph Lauren,E-commerce,North America,Software,2026-04-08,1465000
+PO-1097,PRJ-007,ServiceNow,Polo Ralph Lauren,Stores,North America,Software,2026-04-06,3380000
+PO-1098,PRJ-005,Accenture,Polo Ralph Lauren,E-commerce,APAC,Consulting,2026-05-03,2620000
+PO-1099,PRJ-022,TCS,Ralph Lauren Home,Stores,North America,Implementation Services,2026-08-23,1315000
+PO-1100,PRJ-015,SAP,Lauren Ralph Lauren,E-commerce,North America,Software,2026-06-05,2085000
+PO-1101,PRJ-006,Oracle,Lauren Ralph Lauren,Wholesale,Europe,Software,2026-09-03,3875000
+PO-1102,PRJ-004,Salesforce,RRL,Wholesale,Europe,Software,2026-05-12,1790000
+PO-1103,PRJ-004,Oracle,RRL,Wholesale,Europe,Software,2026-04-07,1795000
+PO-1104,PRJ-019,Microsoft,Ralph Lauren Home,E-commerce,APAC,Software,2026-07-06,2230000
+PO-1105,PRJ-023,Accenture,Lauren Ralph Lauren,Stores,Europe,Consulting,2026-04-20,3230000
+PO-1106,PRJ-023,ServiceNow,Lauren Ralph Lauren,Stores,Europe,Software,2026-09-08,1440000
+PO-1107,PRJ-004,SAP,RRL,Wholesale,Europe,Software,2026-10-15,1740000
+PO-1108,PRJ-028,Microsoft,Ralph Lauren Home,Wholesale,APAC,Software,2026-09-01,815000
+PO-1109,PRJ-026,Oracle,Lauren Ralph Lauren,E-commerce,Europe,Software,2026-04-11,1975000
+PO-1110,PRJ-018,HP Inc,Lauren Ralph Lauren,Wholesale,North America,Hardware,2026-09-17,2095000
+PO-1111,PRJ-003,Cisco,Polo Ralph Lauren,E-commerce,North America,Network,2026-09-13,1945000
+PO-1112,PRJ-001,ServiceNow,Ralph Lauren Home,Stores,APAC,Software,2026-07-17,2705000
+PO-1113,PRJ-004,HP Inc,RRL,Wholesale,Europe,Hardware,2026-07-02,3450000
+PO-1114,PRJ-029,ServiceNow,RRL,Stores,APAC,Software,2026-07-27,3820000
+PO-1115,PRJ-005,HP Inc,Polo Ralph Lauren,E-commerce,APAC,Hardware,2026-05-16,3955000
+PO-1116,PRJ-017,Microsoft,Polo Ralph Lauren,Wholesale,North America,Software,2026-06-09,3350000
+PO-1117,PRJ-026,Cisco,Lauren Ralph Lauren,E-commerce,Europe,Network,2026-08-02,2580000
+PO-1118,PRJ-014,ServiceNow,Lauren Ralph Lauren,Wholesale,Europe,Software,2026-10-05,3230000
+PO-1119,PRJ-009,Dell Technologies,RRL,Stores,North America,Hardware,2026-06-02,640000
+PO-1120,PRJ-009,Zebra Technologies,RRL,Stores,North America,Store Hardware,2026-06-02,2575000
+PO-1121,PRJ-019,Oracle,Ralph Lauren Home,E-commerce,APAC,Software,2026-09-19,2140000
+PO-1122,PRJ-011,Infosys,RRL,Wholesale,APAC,Implementation Services,2026-08-05,1860000
+PO-1123,PRJ-006,Zebra Technologies,Lauren Ralph Lauren,Wholesale,Europe,Store Hardware,2026-05-25,2015000
+PO-1124,PRJ-026,Deloitte,Lauren Ralph Lauren,E-commerce,Europe,Consulting,2026-06-27,1630000
+PO-1125,PRJ-029,Oracle,RRL,Stores,APAC,Software,2026-09-27,1610000
+PO-1126,PRJ-018,Infosys,Lauren Ralph Lauren,Wholesale,North America,Implementation Services,2026-08-11,1175000
+PO-1127,PRJ-003,Accenture,Polo Ralph Lauren,E-commerce,North America,Consulting,2026-10-02,2280000
+PO-1128,PRJ-016,Cisco,Ralph Lauren Home,Wholesale,North America,Network,2026-10-12,1430000
+PO-1129,PRJ-023,Zebra Technologies,Lauren Ralph Lauren,Stores,Europe,Store Hardware,2026-09-13,3840000
+PO-1130,PRJ-016,Zebra Technologies,Ralph Lauren Home,Wholesale,North America,Store Hardware,2026-04-05,675000
+PO-1131,PRJ-010,Accenture,Polo Ralph Lauren,E-commerce,APAC,Consulting,2026-07-13,3740000
+PO-1132,PRJ-008,Deloitte,Ralph Lauren Home,E-commerce,Europe,Consulting,2026-09-17,3175000
+PO-1133,PRJ-012,Zebra Technologies,Lauren Ralph Lauren,Wholesale,North America,Store Hardware,2026-08-20,2915000
+PO-1134,PRJ-012,HP Inc,Lauren Ralph Lauren,Wholesale,North America,Hardware,2026-10-08,3015000
+PO-1135,PRJ-011,Dell Technologies,RRL,Wholesale,APAC,Hardware,2026-09-27,2520000
+PO-1136,PRJ-009,Deloitte,RRL,Stores,North America,Consulting,2026-06-04,1380000
+PO-1137,PRJ-004,SAP,RRL,Wholesale,Europe,Software,2026-05-20,1815000
+PO-1138,PRJ-004,SAP,RRL,Wholesale,Europe,Software,2026-08-16,3730000
+PO-1139,PRJ-006,Accenture,Lauren Ralph Lauren,Wholesale,Europe,Consulting,2026-05-26,3980000
+PO-1140,PRJ-016,Deloitte,Ralph Lauren Home,Wholesale,North America,Consulting,2026-10-03,3215000
+PO-1141,PRJ-025,Cisco,Polo Ralph Lauren,Wholesale,North America,Network,2026-08-31,1645000
+PO-1142,PRJ-004,ServiceNow,RRL,Wholesale,Europe,Software,2026-05-20,1715000
+PO-1143,PRJ-008,Dell Technologies,Ralph Lauren Home,E-commerce,Europe,Hardware,2026-05-16,1745000
+PO-1144,PRJ-001,SAP,Ralph Lauren Home,Stores,APAC,Software,2026-08-15,845000
+PO-1145,PRJ-009,Infosys,RRL,Stores,North America,Implementation Services,2026-04-14,3030000
+PO-1146,PRJ-010,SAP,Polo Ralph Lauren,E-commerce,APAC,Software,2026-05-03,3465000
+PO-1147,PRJ-028,Salesforce,Ralph Lauren Home,Wholesale,APAC,Software,2026-08-04,725000
+PO-1148,PRJ-028,Infosys,Ralph Lauren Home,Wholesale,APAC,Implementation Services,2026-08-25,1655000
+PO-1149,PRJ-016,Zebra Technologies,Ralph Lauren Home,Wholesale,North America,Store Hardware,2026-07-22,1940000
+PO-1150,PRJ-006,Infosys,Lauren Ralph Lauren,Wholesale,Europe,Implementation Services,2026-06-04,2645000

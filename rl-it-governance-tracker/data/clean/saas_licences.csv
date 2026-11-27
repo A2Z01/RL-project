@@ -1,0 +1,21 @@
+licence_id,vendor,product,region,seats_paid,seats_used,annual_cost_inr,renewal_date
+SAAS-001,Microsoft,Microsoft 365 E3,North America,1330,690,42560000,2027-06-07
+SAAS-002,Microsoft,Microsoft 365 E3,Europe,1010,787,32320000,2026-10-29
+SAAS-003,Microsoft,Microsoft 365 F3 (Store staff),APAC,1610,723,11270000,2027-02-08
+SAAS-004,Salesforce,Sales Cloud,North America,110,93,16500000,2026-12-06
+SAAS-005,Salesforce,Service Cloud,Europe,90,76,13500000,2027-03-31
+SAAS-006,Salesforce,Marketing Cloud,APAC,30,19,6000000,2026-11-09
+SAAS-007,SAP,S/4HANA Professional User,North America,90,78,22500000,2027-05-02
+SAAS-008,SAP,SuccessFactors,Europe,270,130,16200000,2027-05-24
+SAAS-009,Zoom,Zoom Workplace Business,North America,910,676,16380000,2027-02-02
+SAAS-010,Zoom,Zoom Rooms,Europe,60,44,2400000,2027-03-23
+SAAS-011,Atlassian,Jira Software,APAC,360,266,3240000,2027-06-29
+SAAS-012,Atlassian,Confluence,North America,500,407,3000000,2026-12-15
+SAAS-013,ServiceNow,ITSM Fulfiller,North America,130,100,15600000,2026-11-08
+SAAS-014,ServiceNow,HR Service Delivery,Europe,60,51,4800000,2027-05-18
+SAAS-015,Adobe,Creative Cloud All Apps,North America,210,187,14700000,2027-03-15
+SAAS-016,Adobe,Acrobat Pro,APAC,400,222,8000000,2027-05-15
+SAAS-017,Adobe,Experience Manager Sites,Europe,30,26,9000000,2026-11-07
+SAAS-018,Slack,Slack Business+,North America,830,610,10790000,2026-11-09
+SAAS-019,Slack,Slack Business+,APAC,320,238,4160000,2027-04-15
+SAAS-020,Slack,Slack Enterprise Grid,Europe,590,550,11800000,2027-05-19
